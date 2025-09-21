@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Trung Thu Cho Em 💕</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <!-- Intro mở rèm -->
+  <div id="intro">
+    <div class="curtain left"></div>
+    <div class="curtain right"></div>
+    <div class="intro-text">
+      <h1>🎁 Anh có món quà Trung Thu cho em 🎁</h1>
+      <button id="openGift">Mở quà</button>
+    </div>
+  </div>
+
+  <canvas id="stars"></canvas>
+  <div class="moon"></div>
+
+  <!-- Nhạc nền -->
+  <audio id="bgMusic" loop>
+    <source src="./public/music/trungthu.mp3" type="audio/mpeg"/>
+  </audio>
+
+  <!-- Hero -->
+  <section class="section hero fade-in">
+    <h1>🌕 Chúc Mừng Trung Thu 🌕</h1>
+    <p>Đêm nay trăng sáng rực rỡ, anh gửi tới em và gia đình những lời chúc tốt đẹp nhất 💖</p>
+  </section>
+
+  <!-- Chúc gia đình -->
+  <section class="section fade-in">
+    <h2>👨‍👩‍👧‍👦 Lời chúc cho gia đình em</h2>
+    <p>Anh chúc gia đình em một mùa Trung Thu đoàn viên, an yên, nhiều sức khỏe và tràn đầy hạnh phúc ✨</p>
+  </section>
+
+  <!-- Chúc riêng -->
+  <section class="section fade-in love">
+    <h2>💝 Lời chúc riêng cho em</h2>
+    <p>Em chính là ánh trăng sáng nhất trong lòng anh.  
+       Anh mong em mãi cười tươi, bình an, và luôn hạnh phúc bên anh 🌕</p>
+    <img src="./public/images/couple.jpg" alt="Ảnh của chúng mình" class="photo"/>
+    <button id="loveBtn" class="heart-btn">💖</button>
+    <div id="secretMessage" class="hidden-message">Anh yêu em rất nhiều 😘💕</div>
+  </section>
+
+  <!-- Album -->
+  <section class="section album fade-in">
+    <h2>📸 Album Kỷ Niệm</h2>
+    <div class="album-slider">
+      <button class="prev">⟨</button>
+      <img id="albumImage" src="./public/album/photo1.jpg" alt="Ảnh album"/>
+      <button class="next">⟩</button>
+    </div>
+  </section>
+
+  <!-- Kết -->
+  <section class="section ending fade-in">
+    <h2>💕 Trung Thu 2025</h2>
+    <p>Món quà nhỏ này anh làm chỉ để nói rằng:  
+       <br/><strong class="love-text">Anh yêu em</strong> 🌕💖</p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
